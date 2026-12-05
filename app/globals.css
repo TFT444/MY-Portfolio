@@ -81,3 +81,24 @@ body {
 .pulse-dot {
   animation: pulse-green 2s ease-in-out infinite;
 }
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #22c55e;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .ticker-track,
+  .pulse-dot {
+    animation: none;
+  }
+
+  .flip-card-inner {
+    transition: none;
+  }
+}
