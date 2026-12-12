@@ -15,11 +15,11 @@
   --font-mono: "IBM Plex Mono", monospace;
 }
 
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
+/* Tailwind v4 preflight already applies box-sizing, margin:0 and padding:0
+   in @layer base, so utilities like mx-auto, px-5 and mb-* can override it.
+   Do NOT add an unlayered `* { margin:0; padding:0 }` reset here: being
+   unlayered, it would beat every Tailwind spacing utility and break
+   centering, padding, and gaps site-wide. */
 
 html {
   scroll-behavior: smooth;
