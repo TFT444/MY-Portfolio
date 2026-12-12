@@ -30,6 +30,15 @@ export default function Contact() {
           </div>
         </Reveal>
 
+        <Reveal delay={0.1}>
+          <p className="mt-12 max-w-2xl text-sm md:text-base leading-relaxed" style={{ color: "var(--muted)" }}>
+            Thank you for taking the time to look through my portfolio. I truly
+            appreciate it.
+            <br />
+            <span style={{ color: "var(--accent-2)" }}>Kind regards, {profile.name}.</span>
+          </p>
+        </Reveal>
+
         <div
           className="mt-16 pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3"
           style={{ borderTop: "1px solid var(--border)" }}

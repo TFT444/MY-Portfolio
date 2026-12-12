@@ -24,29 +24,29 @@ export const capabilities = [
   {
     title: "CLOUD SECURITY POSTURE (CSPM)",
     points: [
-      "Developed 51 of OpenShield's 155 Azure scanner rules across storage, network, identity, AKS, and Key Vault.",
-      "Mapped findings to CIS, NIST CSF, ISO 27001, and SOC 2.",
-      "Lead maintainer of the scanner engine and AI layer on the OWASP-listed project, since the project's first week.",
+      "Lead maintainer of OpenShield's scanner engine and AI layer, since week one.",
+      "155 Azure rules: storage, network, identity, AKS, Key Vault.",
+      "Mapped to CIS, NIST CSF, ISO 27001, SOC 2.",
     ],
     chips: ["Azure", "Python", "CSPM", "CIS", "NIST", "ISO 27001"],
   },
   {
     title: "DETECTION ENGINEERING & SIEM",
     points: [
-      "Built RetailShield: 19 KQL detection rules and 8 SOAR playbooks for UK retail, 22.5 min MTTD.",
-      "Shipped 11+ SOC and SIEM labs across Microsoft Sentinel, Splunk, and AWS.",
-      "Mapped detections to MITRE ATT&CK with automated incident response.",
+      "RetailShield: 19 KQL rules, 8 SOAR playbooks, 22.5 min MTTD.",
+      "11+ SOC and SIEM labs: Sentinel, Splunk, AWS.",
+      "Detections mapped to MITRE ATT&CK.",
     ],
     chips: ["Microsoft Sentinel", "KQL", "Splunk", "SOAR", "MITRE ATT&CK"],
   },
   {
     title: "AI / LLM SECURITY",
     points: [
-      "Founder of DUSK: runtime behavioural detection and policy gating for autonomous AI agent actions.",
-      "Detects network sweeps mapped to MITRE ATT&CK T1046, with full CI security gating.",
-      "Building guardrails and MCP tooling security for agentic systems.",
+      "DUSK: runtime behavioural gate for AI agents, per-agent baselines.",
+      "Superlinked SIE example, co-built and published.",
+      "Cloudflare Worker gateway, MCP, MITRE ATT&CK + ATLAS.",
     ],
-    chips: ["AI Security", "MITRE ATT&CK", "Runtime Security", "Python"],
+    chips: ["AI Security", "MITRE ATT&CK + ATLAS", "Runtime Security", "Superlinked", "Cloudflare Workers"],
   },
 ];
 
@@ -68,9 +68,9 @@ export const officialProjects = [
     org: "ShieldTech-Ltd",
     role: "Founder & Lead Engineer",
     description:
-      "Vendor-neutral runtime behavioural detection and policy gating for autonomous AI agent actions. Detects network sweeps mapped to MITRE ATT&CK T1046. Full CI security gating on every commit.",
-    stats: ["Apache-2.0", "MITRE ATT&CK T1046", "Full CI gating", "Open-source"],
-    tags: ["Python", "AI Security", "MITRE ATT&CK", "Runtime Security", "Open-source"],
+      "Vendor-neutral runtime behavioural gate for autonomous AI agents. DUSK judges each proposed agent action against a per-agent behavioural baseline, catching prompt injection, agent impersonation, and scope creep even when the agent's credentials are valid. Runs in watch or fail-closed enforce mode, issues signed action permits with replay protection and redacted audit records, and maps detections to MITRE ATT&CK and ATLAS. Ships with a control-plane service, CLI, and MCP server.",
+    stats: ["Apache-2.0", "MITRE ATT&CK + ATLAS", "Superlinked SIE example", "Cloudflare Worker gateway"],
+    tags: ["Python", "AI Security", "Runtime Security", "MITRE ATT&CK", "Cloudflare Workers", "Superlinked"],
     github: "https://github.com/ShieldTech-Ltd/DUSK",
     doi: "https://doi.org/10.5281/zenodo.24357334",
     highlight: true,
@@ -200,7 +200,7 @@ export const certifications = [
   },
   {
     name: "AI Security",
-    issuer: "Certificate",
+    issuer: "TryHackMe",
     year: "2026",
     file: "/certificates/AI-Security-Certificate.pdf",
   },
@@ -209,7 +209,7 @@ export const certifications = [
 export const skills = {
   "Cloud Security": ["Microsoft Azure", "Azure CSPM", "Entra ID", "Key Vault", "AKS", "AWS IAM/EC2"],
   "Detection & SIEM": ["Microsoft Sentinel", "KQL", "Splunk", "SPL", "SOAR", "Azure Logic Apps", "MITRE ATT&CK"],
-  "Security Engineering": ["Python", "REST APIs", "Azure SDK", "HMAC-SHA256", "Rate Limiting", "Input Validation"],
+  "Security Engineering": ["Python", "REST APIs", "Azure SDK", "Cloudflare Workers", "Superlinked SIE", "MCP", "HMAC-SHA256", "Rate Limiting"],
   "Offensive Security": ["Active Directory Attacks", "Kerberoasting", "Pass-the-Hash", "Kali Linux", "Impacket", "Wireshark"],
   "SAST & Vulnerability": ["CodeQL", "Semgrep", "Bandit", "pip-audit", "Trivy", "Gitleaks"],
   "Frameworks": ["CIS Benchmarks", "NIST CSF", "ISO 27001", "SOC 2", "OWASP", "MITRE ATT&CK"],
@@ -240,20 +240,23 @@ export const experience = [
     logo: "/openshield-logo.png",
     initials: "OS",
     points: [
-      "Lead maintainer of the scanner engine and AI layer, contributing since the project's first week, reviewing and merging contributor PRs and maintaining engineering and compliance documentation.",
-      "Lead maintainer of the Azure CSPM scanner rules (155 checks across identity, networking, AKS, storage, Key Vault, governance, and post-quantum cryptography), mapped to CIS, NIST CSF, ISO 27001, and SOC 2 with documented remediation.",
-      "Built the DevSecOps CI/CD pipeline: 13 gated jobs covering SAST (Bandit, Semgrep, CodeQL), secret scanning (Gitleaks), SCA (pip-audit, dependency-review), SBOM generation (Syft), and container scanning (Trivy), with DCO and branch-protection enforcement.",
-      "Designed and built the CSPM AI integration: a RAG-backed agent exposing scoped CSPM tools over MCP, with tenant scoping, role-based tool checks, prompt-injection guardrails (OWASP LLM01), output validation (LLM05), and a pluggable multi-provider model backend.",
+      "Lead maintainer of the scanner engine and AI layer, since the project's first week.",
+      "155 Azure CSPM rules mapped to CIS, NIST CSF, ISO 27001, SOC 2.",
+      "DevSecOps CI/CD: Bandit, Semgrep, CodeQL, Gitleaks, pip-audit, Syft SBOM, Trivy.",
+      "RAG AI agent over MCP with prompt-injection and output guardrails (LLM01 / LLM05).",
     ],
   },
   {
     company: "DUSK (ShieldTech)",
-    role: "Founder & Lead Developer",
-    period: "2026 - Present",
+    role: "Founder & Lead Engineer",
+    period: "Jun 2026 - Present",
     initials: "DU",
     points: [
-      "Develop a Python runtime policy gate for AI agent actions with signed action permits, replay protection, fail-closed decisions, and redacted audit records.",
-      "Build automated tests and CLI tooling.",
+      "Runtime behavioural gate for AI agents: per-agent baselines, signed permits, fail-closed enforce.",
+      "Detections mapped to MITRE ATT&CK and ATLAS.",
+      "Co-built the Superlinked SIE agent-action-monitor example.",
+      "Cloudflare Worker edge gateway, the basis of a Cloudflare proposal.",
+      "Control-plane service (Postgres, JWKS, audit), CLI, MCP; preparing OWASP Incubator submission.",
     ],
   },
   {
@@ -262,8 +265,8 @@ export const experience = [
     period: "Oct 2024 - Present",
     initials: "NK",
     points: [
-      "Support customers and colleagues, verify deliveries and inventory, and maintain accurate operational records.",
-      "Troubleshoot RFID scanners, printers, PCs, and Wi-Fi issues during shifts.",
+      "Retail operations: deliveries, inventory, accurate records.",
+      "On-shift tech support: RFID scanners, printers, PCs, Wi-Fi.",
     ],
   },
 ];
