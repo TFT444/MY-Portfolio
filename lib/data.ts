@@ -3,20 +3,20 @@ export const profile = {
   handle: "TANVIR_FARHAD",
   title: "Cloud & AI Security Engineer",
   tagline:
-    "Final-year engineer building open-source cloud security posture tooling, detection content, and guardrails for AI agents.",
+    "I build open-source security tooling: cloud posture management, detection engineering, and runtime guardrails for autonomous AI agents.",
   location: "London, UK",
   email: "tanvirfarhad007@gmail.com",
   github: "https://github.com/TFT444",
   linkedin: "https://linkedin.com/in/tanvir-farhad-466940307",
   cv: "/Tanvir-Farhad-CV.pdf",
-  bio: "BSc Computing Systems student at Ulster University London. #2 contributor on OpenShield (OWASP-listed Azure CSPM). Founder of RetailShield and DUSK. Building open-source security tools across cloud posture, detection engineering, and AI threat analysis.",
+  bio: "Final-year BSc Computing Systems student at Ulster University London and a maintainer of OWASP OpenShield, an open-source Azure cloud security posture platform, where I am the lead maintainer of the scanner engine and AI layer. I ship security tooling across cloud posture management, detection engineering, and AI agent safety, and I founded RetailShield and DUSK.",
 };
 
 // Honest, verifiable hero metrics (value animates from 0)
 export const heroStats = [
-  { prefix: "#", value: 2, suffix: "", label: "OpenShield contributor (OWASP)" },
+  { prefix: "", value: 155, suffix: "", label: "Azure scanner rules (OpenShield lead maintainer)" },
   { prefix: "", value: 14, suffix: "+", label: "Security projects shipped" },
-  { prefix: "", value: 51, suffix: "", label: "CSPM scanner rules authored" },
+  { prefix: "", value: 51, suffix: "", label: "CSPM scanner rules shipped" },
 ];
 
 // "What I Do" capability rows
@@ -24,9 +24,9 @@ export const capabilities = [
   {
     title: "CLOUD SECURITY POSTURE (CSPM)",
     points: [
-      "Authored 51 of OpenShield's 144 Azure scanner rules across storage, network, identity, AKS, and Key Vault.",
+      "Developed 51 of OpenShield's 155 Azure scanner rules across storage, network, identity, AKS, and Key Vault.",
       "Mapped findings to CIS, NIST CSF, ISO 27001, and SOC 2.",
-      "AI & Scanner Rules Lead and #2 contributor on the OWASP-listed project.",
+      "Lead maintainer of the scanner engine and AI layer on the OWASP-listed project, since the project's first week.",
     ],
     chips: ["Azure", "Python", "CSPM", "CIS", "NIST", "ISO 27001"],
   },
@@ -54,10 +54,10 @@ export const officialProjects = [
   {
     name: "OpenShield",
     org: "OWASP",
-    role: "Maintainer · AI Integration Lead · DevSecOps",
+    role: "Lead Maintainer · Scanner Rules & AI",
     description:
-      "Open-source Azure Cloud Security Posture Management platform (OWASP). 144 scanner rules across storage, network, identity, AKS, Key Vault, and post-quantum cryptography, mapped to CIS, NIST CSF, ISO 27001, and SOC 2. As a maintainer, reviews and merges contributor PRs, coordinates the team, and leads the CSPM AI integration.",
-    stats: ["57 commits", "25+ merged PRs", "51 scanner rules authored", "OWASP-listed"],
+      "Open-source Azure Cloud Security Posture Management platform (OWASP). 155 scanner rules across storage, network, identity, AKS, Key Vault, and post-quantum cryptography, mapped to CIS, NIST CSF, ISO 27001, and SOC 2. As the lead maintainer of the scanner engine and AI layer, reviews and merges contributor PRs, owns the DevSecOps CI/CD pipeline, and leads the CSPM AI integration.",
+    stats: ["Lead maintainer", "155 scanner rules", "DevSecOps CI/CD", "RAG AI agent"],
     tags: ["Python", "Azure", "CSPM", "OWASP", "CIS", "NIST", "ISO 27001"],
     github: "https://github.com/OWASP/openshield",
     live: "https://openshield-gules.vercel.app",
@@ -235,14 +235,15 @@ export const publications = [
 export const experience = [
   {
     company: "OWASP OpenShield",
-    role: "AI & Scanner Rules Lead · Maintainer",
+    role: "Lead Maintainer · Scanner Rules & AI",
     period: "May 2026 - Present",
     logo: "/openshield-logo.png",
     initials: "OS",
     points: [
-      "Develop and review Python cloud security checks for Azure identity, compute, networking, and Key Vault; map findings to CIS, NIST CSF, ISO 27001, and SOC 2 with documented remediation.",
-      "Built a Microsoft Sentinel log-ingestion integration using authenticated REST requests, batching, and retries, with KQL detections and documented validation.",
-      "Contributed to an AI-assisted cloud security workflow that uses scan evidence to explain findings and remediation, with prompt safeguards and output validation. Coordinate reviews and maintain engineering and compliance documentation.",
+      "Lead maintainer of the scanner engine and AI layer, contributing since the project's first week, reviewing and merging contributor PRs and maintaining engineering and compliance documentation.",
+      "Lead maintainer of the Azure CSPM scanner rules (155 checks across identity, networking, AKS, storage, Key Vault, governance, and post-quantum cryptography), mapped to CIS, NIST CSF, ISO 27001, and SOC 2 with documented remediation.",
+      "Built the DevSecOps CI/CD pipeline: 13 gated jobs covering SAST (Bandit, Semgrep, CodeQL), secret scanning (Gitleaks), SCA (pip-audit, dependency-review), SBOM generation (Syft), and container scanning (Trivy), with DCO and branch-protection enforcement.",
+      "Designed and built the CSPM AI integration: a RAG-backed agent exposing scoped CSPM tools over MCP, with tenant scoping, role-based tool checks, prompt-injection guardrails (OWASP LLM01), output validation (LLM05), and a pluggable multi-provider model backend.",
     ],
   },
   {
