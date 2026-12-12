@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <rect width="32" height="32" fill="#0a0a0a"/>
+  <!-- fused TF: shared center stem, top crossbar (T top + F top line), F middle line to the right -->
+  <rect x="4" y="7" width="24" height="5" fill="#ffffff"/>
+  <rect x="13.5" y="7" width="5" height="18" fill="#ffffff"/>
+  <rect x="13.5" y="15" width="13" height="4" fill="#ffffff"/>
+</svg>
