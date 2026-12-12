@@ -1,62 +1,47 @@
-"use client";
-import { motion } from "framer-motion";
 import { profile } from "@/lib/data";
+import { IconBrandGithub, IconBrandLinkedin, IconMail, IconMapPin } from "@tabler/icons-react";
+import SectionHeading from "./SectionHeading";
+import Reveal from "./Reveal";
 
 export default function Contact() {
   return (
-    <section id="contact" className="px-8 pb-32 max-w-7xl mx-auto">
-      <motion.div
-        initial={{ opacity: 0, y: 40 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-        className="rounded-2xl p-12 md:p-20 text-center relative overflow-hidden"
-        style={{ background: "#080808", border: "1px solid #141414" }}
-      >
-        {/* Background glow */}
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 rounded-full pointer-events-none"
-          style={{ background: "radial-gradient(circle, rgba(34,197,94,0.05), transparent 70%)" }} />
+    <section id="contact" className="grid-bg relative py-24 md:py-32">
+      <div className="mx-auto max-w-6xl px-5 md:px-8 relative">
+        <SectionHeading index="07" kicker="SECTION_07" title="Reach Out" />
 
-        <div className="text-xs font-mono tracking-widest mb-6" style={{ color: "#22c55e" }}>
-          06 / CONTACT
+        <Reveal>
+          <p className="max-w-2xl text-sm md:text-base leading-relaxed mb-10" style={{ color: "var(--muted)" }}>
+            Open to graduate schemes and junior security roles. If you&apos;re hiring in cloud
+            security, detection engineering, or AI security, let&apos;s talk.
+          </p>
+        </Reveal>
+
+        <Reveal delay={0.05}>
+          <div className="flex flex-wrap gap-4">
+            <a href={`mailto:${profile.email}`} className="btn btn-accent">
+              <IconMail size={16} /> {profile.email}
+            </a>
+            <a href={profile.github} target="_blank" rel="noopener noreferrer" className="btn">
+              <IconBrandGithub size={16} /> GitHub
+            </a>
+            <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" className="btn">
+              <IconBrandLinkedin size={16} /> LinkedIn
+            </a>
+          </div>
+        </Reveal>
+
+        <div
+          className="mt-16 pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3"
+          style={{ borderTop: "1px solid var(--border)" }}
+        >
+          <span className="text-xs flex items-center gap-2" style={{ color: "var(--dim)" }}>
+            <IconMapPin size={14} /> {profile.location}
+          </span>
+          <span className="text-xs" style={{ color: "var(--dim)" }}>
+            © 2026 {profile.name} · built with Next.js
+          </span>
         </div>
-        <h2 className="font-black leading-none tracking-tighter mb-4"
-          style={{ fontSize: "clamp(3rem, 8vw, 7rem)" }}>
-          <span className="text-white">Let&apos;s </span>
-          <span style={{ WebkitTextStroke: "2px #22c55e", color: "transparent" }}>work</span>
-          <br />
-          <span className="text-white">together.</span>
-        </h2>
-        <p className="mb-10 text-sm max-w-md mx-auto" style={{ color: "#374151" }}>
-          Open to security engineering internships and entry-level roles. Always happy to connect.
-        </p>
-        <div className="flex gap-4 justify-center flex-wrap">
-          <motion.a
-            href={`mailto:${profile.email}`}
-            whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.97 }}
-            className="px-7 py-3 rounded-full font-semibold text-sm"
-            style={{ background: "#22c55e", color: "#000" }}
-          >
-            Send Email
-          </motion.a>
-          <motion.a
-            href={profile.linkedin} target="_blank" rel="noopener noreferrer"
-            whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.97 }}
-            className="px-7 py-3 rounded-full font-semibold text-sm"
-            style={{ border: "1px solid #222", color: "#9ca3af" }}
-          >
-            LinkedIn
-          </motion.a>
-          <motion.a
-            href={profile.github} target="_blank" rel="noopener noreferrer"
-            whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.97 }}
-            className="px-7 py-3 rounded-full font-semibold text-sm"
-            style={{ border: "1px solid #222", color: "#9ca3af" }}
-          >
-            GitHub
-          </motion.a>
-        </div>
-      </motion.div>
+      </div>
     </section>
   );
 }

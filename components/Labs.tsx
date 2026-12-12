@@ -1,56 +1,52 @@
-"use client";
-import { motion } from "framer-motion";
 import { labProjects } from "@/lib/data";
-
-function LabCard({ project, index }: { project: (typeof labProjects)[0]; index: number }) {
-  return (
-    <motion.div
-      initial={{ opacity: 0, y: 30 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "-60px" }}
-      transition={{ duration: 0.6, delay: (index % 3) * 0.1, ease: [0.16, 1, 0.3, 1] }}
-      whileHover={{ borderColor: "rgba(34,197,94,0.3)", y: -2 }}
-      className="rounded-xl p-5 flex flex-col gap-3 cursor-default"
-      style={{ background: "#080808", border: "1px solid #141414", transition: "border-color 0.2s, transform 0.2s" }}
-    >
-      <div className="flex items-start justify-between gap-3">
-        <h3 className="text-sm font-semibold leading-snug text-white">{project.name}</h3>
-        <a href={project.github} target="_blank" rel="noopener noreferrer"
-          className="shrink-0 w-7 h-7 flex items-center justify-center rounded text-xs font-mono transition-colors"
-          style={{ border: "1px solid #1f1f1f", color: "#4b5563" }}>
-          ↗
-        </a>
-      </div>
-      <p className="text-xs leading-relaxed" style={{ color: "#374151" }}>{project.description}</p>
-      <div className="flex flex-wrap gap-1.5 mt-auto">
-        {project.tags.map(t => (
-          <span key={t} className="px-2 py-0.5 rounded text-xs font-mono"
-            style={{ background: "rgba(34,197,94,0.04)", color: "#4b7c5c", border: "1px solid rgba(34,197,94,0.08)" }}>
-            {t}
-          </span>
-        ))}
-      </div>
-    </motion.div>
-  );
-}
+import { IconBrandGithub } from "@tabler/icons-react";
+import SectionHeading from "./SectionHeading";
+import Reveal from "./Reveal";
 
 export default function Labs() {
   return (
-    <section id="labs" className="px-8 pb-24 max-w-7xl mx-auto">
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.6 }}
-        className="mb-12"
-      >
-        <div className="text-xs font-mono tracking-widest mb-3" style={{ color: "#22c55e" }}>
-          02 / CYBERSECURITY LABS
+    <section id="labs" className="relative py-24 md:py-32">
+      <div className="mx-auto max-w-6xl px-5 md:px-8 relative">
+        <SectionHeading
+          index="04"
+          kicker="SECTION_04"
+          title="Labs"
+          subtitle="Hands-on SOC, detection, and malware-analysis labs."
+        />
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          {labProjects.map((lab, i) => (
+            <Reveal key={lab.name} delay={(i % 3) * 0.06}>
+              <a
+                href={lab.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="card h-full p-5 flex flex-col group"
+              >
+                <div className="flex items-start justify-between gap-3 mb-3">
+                  <h3 className="text-sm font-semibold leading-snug tracking-wide" style={{ color: "var(--text)" }}>
+                    {lab.name}
+                  </h3>
+                  <IconBrandGithub size={16} className="shrink-0 opacity-50 group-hover:opacity-100 transition-opacity" />
+                </div>
+                <p className="text-xs leading-relaxed mb-4" style={{ color: "var(--muted)" }}>
+                  {lab.description}
+                </p>
+                <div className="mt-auto flex flex-wrap gap-1.5">
+                  {lab.tags.slice(0, 3).map((t) => (
+                    <span
+                      key={t}
+                      className="text-[0.65rem] uppercase tracking-wide px-2 py-0.5"
+                      style={{ border: "1px solid var(--border)", color: "var(--dim)" }}
+                    >
+                      {t}
+                    </span>
+                  ))}
+                </div>
+              </a>
+            </Reveal>
+          ))}
         </div>
-        <h2 className="text-6xl font-black text-white">Hands-on research.</h2>
-      </motion.div>
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-        {labProjects.map((p, i) => <LabCard key={p.name} project={p} index={i} />)}
       </div>
     </section>
   );

@@ -1,13 +1,54 @@
 export const profile = {
   name: "Tanvir Farhad",
-  title: "Security Engineer",
-  tagline: "Building cloud posture, detection engineering, and AI threat tools",
+  handle: "TANVIR_FARHAD",
+  title: "Cloud & AI Security Engineer",
+  tagline:
+    "Final-year engineer building open-source cloud security posture tooling, detection content, and guardrails for AI agents.",
   location: "London, UK",
   email: "tanvirfarhad007@gmail.com",
   github: "https://github.com/TFT444",
   linkedin: "https://linkedin.com/in/tanvir-farhad-466940307",
-  bio: "BSc Computing Systems student at Ulster University London. #2 contributor on OpenShield (OWASP-listed Azure CSPM). Founder of RetailShield. Building open-source security tools across cloud posture, detection engineering, and AI threat analysis.",
+  cv: "/certificates/AI-Security-Certificate.pdf",
+  bio: "BSc Computing Systems student at Ulster University London. #2 contributor on OpenShield (OWASP-listed Azure CSPM). Founder of RetailShield and DUSK. Building open-source security tools across cloud posture, detection engineering, and AI threat analysis.",
 };
+
+// Honest, verifiable hero metrics (value animates from 0)
+export const heroStats = [
+  { prefix: "#", value: 2, suffix: "", label: "OpenShield contributor (OWASP)" },
+  { prefix: "", value: 14, suffix: "+", label: "Security projects shipped" },
+  { prefix: "", value: 51, suffix: "", label: "CSPM scanner rules authored" },
+];
+
+// "What I Do" capability rows
+export const capabilities = [
+  {
+    title: "CLOUD SECURITY POSTURE (CSPM)",
+    points: [
+      "Authored 51 of OpenShield's 144 Azure scanner rules across storage, network, identity, AKS, and Key Vault.",
+      "Mapped findings to CIS, NIST CSF, ISO 27001, and SOC 2.",
+      "AI & Scanner Rules Lead and #2 contributor on the OWASP-listed project.",
+    ],
+    chips: ["Azure", "Python", "CSPM", "CIS", "NIST", "ISO 27001"],
+  },
+  {
+    title: "DETECTION ENGINEERING & SIEM",
+    points: [
+      "Built RetailShield: 19 KQL detection rules and 8 SOAR playbooks for UK retail, 22.5 min MTTD.",
+      "Shipped 11+ SOC and SIEM labs across Microsoft Sentinel, Splunk, and AWS.",
+      "Mapped detections to MITRE ATT&CK with automated incident response.",
+    ],
+    chips: ["Microsoft Sentinel", "KQL", "Splunk", "SOAR", "MITRE ATT&CK"],
+  },
+  {
+    title: "AI / LLM SECURITY",
+    points: [
+      "Founder of DUSK: runtime behavioural detection and policy gating for autonomous AI agent actions.",
+      "Detects network sweeps mapped to MITRE ATT&CK T1046, with full CI security gating.",
+      "Building guardrails and MCP tooling security for agentic systems.",
+    ],
+    chips: ["AI Security", "MITRE ATT&CK", "Runtime Security", "Python"],
+  },
+];
 
 export const officialProjects = [
   {
