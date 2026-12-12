@@ -72,6 +72,7 @@ export const officialProjects = [
     stats: ["Apache-2.0", "MITRE ATT&CK T1046", "Full CI gating", "Open-source"],
     tags: ["Python", "AI Security", "MITRE ATT&CK", "Runtime Security", "Open-source"],
     github: "https://github.com/ShieldTech-Ltd/DUSK",
+    doi: "https://doi.org/10.5281/zenodo.24357334",
     highlight: true,
   },
   {
@@ -215,6 +216,13 @@ export const skills = {
 };
 
 export const publications = [
+  {
+    title: "DUSK: Evidence-Aware Authorization and Contract-Bound Execution for AI Agent Actions",
+    author: "Farhad, T.",
+    year: "2026",
+    publisher: "Zenodo",
+    doi: "https://doi.org/10.5281/zenodo.24357334",
+  },
   {
     title: "RetailShield: A Sentinel-Native Detection and Response Content Pack for UK Retail",
     author: "Farhad, T.",
