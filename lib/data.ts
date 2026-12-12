@@ -8,7 +8,7 @@ export const profile = {
   email: "tanvirfarhad007@gmail.com",
   github: "https://github.com/TFT444",
   linkedin: "https://linkedin.com/in/tanvir-farhad-466940307",
-  cv: "/certificates/AI-Security-Certificate.pdf",
+  cv: "/Tanvir-Farhad-CV.pdf",
   bio: "BSc Computing Systems student at Ulster University London. #2 contributor on OpenShield (OWASP-listed Azure CSPM). Founder of RetailShield and DUSK. Building open-source security tools across cloud posture, detection engineering, and AI threat analysis.",
 };
 
