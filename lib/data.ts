@@ -54,10 +54,10 @@ export const officialProjects = [
   {
     name: "OpenShield",
     org: "OWASP",
-    role: "AI & Scanner Rules Lead · #2 Contributor",
+    role: "Maintainer · AI Integration Lead · DevSecOps",
     description:
-      "Open-source Azure Cloud Security Posture Management platform. 144 scanner rules across storage, network, identity, AKS, Key Vault, and post-quantum cryptography. Findings mapped to CIS, NIST CSF, ISO 27001, and SOC 2.",
-    stats: ["53 commits", "25+ merged PRs", "51 scanner rules authored", "OWASP-listed"],
+      "Open-source Azure Cloud Security Posture Management platform (OWASP). 144 scanner rules across storage, network, identity, AKS, Key Vault, and post-quantum cryptography, mapped to CIS, NIST CSF, ISO 27001, and SOC 2. As a maintainer, reviews and merges contributor PRs, coordinates the team, and leads the CSPM AI integration.",
+    stats: ["57 commits", "25+ merged PRs", "51 scanner rules authored", "OWASP-listed"],
     tags: ["Python", "Azure", "CSPM", "OWASP", "CIS", "NIST", "ISO 27001"],
     github: "https://github.com/OWASP/openshield",
     live: "https://openshield-gules.vercel.app",
