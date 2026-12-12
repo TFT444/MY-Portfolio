@@ -231,3 +231,38 @@ export const publications = [
     doi: "https://doi.org/10.5281/zenodo.20608262",
   },
 ];
+
+export const experience = [
+  {
+    company: "OWASP OpenShield",
+    role: "AI & Scanner Rules Lead · Maintainer",
+    period: "May 2026 - Present",
+    logo: "/openshield-logo.png",
+    initials: "OS",
+    points: [
+      "Develop and review Python cloud security checks for Azure identity, compute, networking, and Key Vault; map findings to CIS, NIST CSF, ISO 27001, and SOC 2 with documented remediation.",
+      "Built a Microsoft Sentinel log-ingestion integration using authenticated REST requests, batching, and retries, with KQL detections and documented validation.",
+      "Contributed to an AI-assisted cloud security workflow that uses scan evidence to explain findings and remediation, with prompt safeguards and output validation. Coordinate reviews and maintain engineering and compliance documentation.",
+    ],
+  },
+  {
+    company: "DUSK (ShieldTech)",
+    role: "Founder & Lead Developer",
+    period: "2026 - Present",
+    initials: "DU",
+    points: [
+      "Develop a Python runtime policy gate for AI agent actions with signed action permits, replay protection, fail-closed decisions, and redacted audit records.",
+      "Build automated tests and CLI tooling.",
+    ],
+  },
+  {
+    company: "Nike London",
+    role: "Retail Operations Associate",
+    period: "Oct 2024 - Present",
+    initials: "NK",
+    points: [
+      "Support customers and colleagues, verify deliveries and inventory, and maintain accurate operational records.",
+      "Troubleshoot RFID scanners, printers, PCs, and Wi-Fi issues during shifts.",
+    ],
+  },
+];

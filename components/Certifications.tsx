@@ -8,8 +8,8 @@ export default function Certifications() {
     <section id="certifications" className="relative py-24 md:py-32">
       <div className="mx-auto max-w-6xl px-5 md:px-8 relative">
         <SectionHeading
-          index="06"
-          kicker="SECTION_06"
+          index="07"
+          kicker="SECTION_07"
           title="Credentials"
           subtitle="Certifications and published research."
         />

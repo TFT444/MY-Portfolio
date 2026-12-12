@@ -8,8 +8,8 @@ export default function Labs() {
     <section id="labs" className="relative py-24 md:py-32">
       <div className="mx-auto max-w-6xl px-5 md:px-8 relative">
         <SectionHeading
-          index="04"
-          kicker="SECTION_04"
+          index="05"
+          kicker="SECTION_05"
           title="Labs"
           subtitle="Hands-on SOC, detection, and malware-analysis labs."
         />

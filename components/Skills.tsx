@@ -8,8 +8,8 @@ export default function Skills() {
     <section id="skills-detail" className="grid-bg relative py-24 md:py-32">
       <div className="mx-auto max-w-6xl px-5 md:px-8 relative">
         <SectionHeading
-          index="05"
-          kicker="SECTION_05"
+          index="06"
+          kicker="SECTION_06"
           title="Stack"
           subtitle="Tools and frameworks I work with."
         />

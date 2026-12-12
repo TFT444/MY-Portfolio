@@ -8,8 +8,8 @@ export default function Projects() {
     <section id="projects" className="grid-bg relative py-24 md:py-32">
       <div className="mx-auto max-w-6xl px-5 md:px-8 relative">
         <SectionHeading
-          index="03"
-          kicker="SECTION_03"
+          index="04"
+          kicker="SECTION_04"
           title="Projects"
           subtitle="Flagship open-source security work."
         />
