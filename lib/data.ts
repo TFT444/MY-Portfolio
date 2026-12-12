@@ -172,6 +172,12 @@ export const labProjects = [
 
 export const certifications = [
   {
+    name: "SC-500: Cloud and AI Security",
+    issuer: "Microsoft",
+    year: "2026",
+    file: "/certificates/SC-500-Cloud-AI-Security-Certificate.pdf",
+  },
+  {
     name: "AI-Driven Cybersecurity Analyst",
     issuer: "LinkedIn Learning",
     year: "2026",
