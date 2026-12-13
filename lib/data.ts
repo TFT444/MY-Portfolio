@@ -14,9 +14,9 @@ export const profile = {
 
 // Honest, verifiable hero metrics (value animates from 0)
 export const heroStats = [
-  { prefix: "", value: 155, suffix: "", label: "Azure scanner rules (OpenShield lead maintainer)" },
-  { prefix: "", value: 14, suffix: "+", label: "Security projects shipped" },
-  { prefix: "", value: 51, suffix: "", label: "CSPM scanner rules shipped" },
+  { prefix: "", value: 155, suffix: "", label: "Azure CSPM rules (OpenShield library)" },
+  { prefix: "", value: 40, suffix: "+", label: "Dependency CVEs remediated" },
+  { prefix: "", value: 51, suffix: "", label: "Scanner rules I authored" },
 ];
 
 // "What I Do" capability rows
@@ -176,10 +176,13 @@ export const labProjects = [
 
 export const certifications = [
   {
-    name: "SC-500: Cloud and AI Security",
+    name: "Microsoft Certified: Cloud and AI Security Engineer Associate",
     issuer: "Microsoft",
     year: "2026",
     file: "/certificates/SC-500-Cloud-AI-Security-Certificate.pdf",
+    verify: "https://learn.microsoft.com/api/credentials/share/en-us/TanvirFarhad-1699/A4481905249FFA0F?sharingId=7B415E84417ECE1F",
+    featured: true,
+    badge: "Associate",
   },
   {
     name: "AI-Driven Cybersecurity Analyst",
@@ -206,6 +209,8 @@ export const certifications = [
     issuer: "TryHackMe",
     year: "2026",
     file: "/certificates/AI-Security-Certificate.pdf",
+    featured: true,
+    badge: "Certificate",
   },
 ];
 

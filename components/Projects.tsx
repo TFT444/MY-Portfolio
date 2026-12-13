@@ -1,5 +1,6 @@
 import { officialProjects } from "@/lib/data";
-import { IconExternalLink, IconBrandGithub, IconBook } from "@tabler/icons-react";
+import { IconExternalLink, IconBrandGithub, IconBook, IconArrowRight } from "@tabler/icons-react";
+import Link from "next/link";
 import SectionHeading from "./SectionHeading";
 import Reveal from "./Reveal";
 
@@ -21,8 +22,11 @@ function Stats({ stats }: { stats?: string[] }) {
 function Actions({ p }: { p: Project }) {
   return (
     <div className="flex flex-wrap gap-3">
+      <Link href={`/projects/${p.name.toLowerCase()}`} className="btn btn-accent" style={{ padding: "0.5rem 0.85rem" }}>
+        <IconArrowRight size={14} /> Case Study
+      </Link>
       {"live" in p && p.live && (
-        <a href={p.live as string} target="_blank" rel="noopener noreferrer" className="btn btn-accent" style={{ padding: "0.5rem 0.85rem" }}>
+        <a href={p.live as string} target="_blank" rel="noopener noreferrer" className="btn" style={{ padding: "0.5rem 0.85rem" }}>
           <IconExternalLink size={14} /> Live Demo
         </a>
       )}

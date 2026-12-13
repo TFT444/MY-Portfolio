@@ -1,5 +1,5 @@
 import { certifications, publications } from "@/lib/data";
-import { IconCertificate, IconFileText } from "@tabler/icons-react";
+import { IconCertificate, IconFileText, IconExternalLink, IconShieldCheck } from "@tabler/icons-react";
 import SectionHeading from "./SectionHeading";
 import Reveal from "./Reveal";
 
@@ -16,34 +16,88 @@ export default function Certifications() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
           <div>
             <h3 className="marker text-sm font-semibold tracking-wide mb-5 uppercase">Certifications</h3>
-            <div className="space-y-px">
-              {certifications.map((c) => {
-                const inner = (
-                  <div
-                    className="flex items-center justify-between gap-4 py-4 px-4 card"
-                  >
-                    <div className="flex items-center gap-3 min-w-0">
-                      <IconCertificate size={18} style={{ color: "var(--accent)" }} className="shrink-0" />
-                      <div className="min-w-0">
-                        <div className="text-sm truncate" style={{ color: "var(--text)" }}>{c.name}</div>
-                        <div className="text-xs" style={{ color: "var(--dim)" }}>{c.issuer}</div>
+
+            {certifications
+              .filter((c) => "featured" in c && c.featured)
+              .map((c) => (
+                <Reveal key={c.name}>
+                  <div className="card p-5 mb-5" style={{ borderColor: "var(--accent)" }}>
+                    <div className="flex items-start justify-between gap-3">
+                      <div className="flex items-start gap-3 min-w-0">
+                        <IconShieldCheck size={22} style={{ color: "var(--accent)" }} className="shrink-0 mt-0.5" />
+                        <div className="min-w-0">
+                          <div className="text-sm font-semibold leading-snug" style={{ color: "var(--text)" }}>{c.name}</div>
+                          <div className="text-xs mt-1" style={{ color: "var(--dim)" }}>{c.issuer} · {c.year}</div>
+                        </div>
                       </div>
+                      {"badge" in c && c.badge && (
+                        <span
+                          className="text-[10px] uppercase tracking-wider px-2 py-1 shrink-0"
+                          style={{ color: "var(--accent-2)", border: "1px solid var(--border-hover)" }}
+                        >
+                          {c.badge as string}
+                        </span>
+                      )}
                     </div>
-                    <span className="text-xs" style={{ color: "var(--accent-2)" }}>{c.year}</span>
+                    <div className="flex flex-wrap gap-3 mt-4">
+                      {"verify" in c && c.verify && (
+                        <a
+                          href={c.verify as string}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 text-xs"
+                          style={{ color: "var(--accent)" }}
+                        >
+                          <IconShieldCheck size={14} /> Verify credential
+                        </a>
+                      )}
+                      {"file" in c && c.file && (
+                        <a
+                          href={c.file as string}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 text-xs"
+                          style={{ color: "var(--muted)" }}
+                        >
+                          <IconExternalLink size={14} /> View certificate
+                        </a>
+                      )}
+                    </div>
                   </div>
-                );
-                return (
-                  <Reveal key={c.name}>
-                    {"file" in c && c.file ? (
-                      <a href={c.file as string} target="_blank" rel="noopener noreferrer">
-                        {inner}
-                      </a>
-                    ) : (
-                      inner
-                    )}
-                  </Reveal>
-                );
-              })}
+                </Reveal>
+              ))}
+
+            <h4 className="text-xs uppercase tracking-wider mb-3" style={{ color: "var(--dim)" }}>
+              Training and applied skills
+            </h4>
+            <div className="space-y-px">
+              {certifications
+                .filter((c) => !("featured" in c && c.featured))
+                .map((c) => {
+                  const inner = (
+                    <div className="flex items-center justify-between gap-4 py-4 px-4 card">
+                      <div className="flex items-center gap-3 min-w-0">
+                        <IconCertificate size={18} style={{ color: "var(--accent)" }} className="shrink-0" />
+                        <div className="min-w-0">
+                          <div className="text-sm truncate" style={{ color: "var(--text)" }}>{c.name}</div>
+                          <div className="text-xs" style={{ color: "var(--dim)" }}>{c.issuer}</div>
+                        </div>
+                      </div>
+                      <span className="text-xs" style={{ color: "var(--accent-2)" }}>{c.year}</span>
+                    </div>
+                  );
+                  return (
+                    <Reveal key={c.name}>
+                      {"file" in c && c.file ? (
+                        <a href={c.file as string} target="_blank" rel="noopener noreferrer">
+                          {inner}
+                        </a>
+                      ) : (
+                        inner
+                      )}
+                    </Reveal>
+                  );
+                })}
             </div>
           </div>
 
