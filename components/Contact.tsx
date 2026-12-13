@@ -7,7 +7,7 @@ export default function Contact() {
   return (
     <section id="contact" className="grid-bg relative py-24 md:py-32">
       <div className="mx-auto max-w-6xl px-5 md:px-8 relative">
-        <SectionHeading index="08" kicker="SECTION_08" title="Reach Out" />
+        <SectionHeading index="08" title="Reach Out" />
 
         <Reveal>
           <p className="max-w-2xl text-sm md:text-base leading-relaxed mb-10" style={{ color: "var(--muted)" }}>

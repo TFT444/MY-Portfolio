@@ -48,7 +48,6 @@ export default function Projects() {
       <div className="mx-auto max-w-6xl px-5 md:px-8 relative">
         <SectionHeading
           index="04"
-          kicker="SECTION_04"
           title="Projects"
           subtitle="Flagship open-source security work."
         />

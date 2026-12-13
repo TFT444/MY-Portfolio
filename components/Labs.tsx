@@ -9,7 +9,6 @@ export default function Labs() {
       <div className="mx-auto max-w-6xl px-5 md:px-8 relative">
         <SectionHeading
           index="05"
-          kicker="SECTION_05"
           title="Labs"
           subtitle="Hands-on SOC, detection, and malware-analysis labs."
         />

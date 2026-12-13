@@ -9,7 +9,6 @@ export default function Certifications() {
       <div className="mx-auto max-w-6xl px-5 md:px-8 relative">
         <SectionHeading
           index="07"
-          kicker="SECTION_07"
           title="Credentials"
           subtitle="Certifications and published research."
         />

@@ -8,7 +8,6 @@ export default function WhatIDo() {
       <div className="mx-auto max-w-6xl px-5 md:px-8 relative">
         <SectionHeading
           index="02"
-          kicker="SECTION_02"
           title="What I Do"
           subtitle="Cloud security engineer building posture tooling, detection content, and guardrails for AI agents."
         />

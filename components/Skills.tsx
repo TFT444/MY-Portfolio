@@ -9,7 +9,6 @@ export default function Skills() {
       <div className="mx-auto max-w-6xl px-5 md:px-8 relative">
         <SectionHeading
           index="06"
-          kicker="SECTION_06"
           title="Stack"
           subtitle="Tools and frameworks I work with."
         />

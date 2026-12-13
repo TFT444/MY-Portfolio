@@ -48,7 +48,6 @@ export default function Experience() {
       <div className="mx-auto max-w-6xl px-5 md:px-8 relative">
         <SectionHeading
           index="03"
-          kicker="SECTION_03"
           title="Experience"
           subtitle="Where I build security, in the open and on the job."
         />
