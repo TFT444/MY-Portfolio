@@ -27,15 +27,19 @@ export default function Hero() {
           variants={container}
           initial="hidden"
           animate="show"
-          className="display text-6xl sm:text-7xl md:text-8xl lg:text-9xl"
+          className="display"
         >
-          <motion.span variants={item} className="block">
+          <motion.span
+            variants={item}
+            className="block text-xl sm:text-2xl md:text-3xl mb-2 md:mb-3"
+            style={{ color: "var(--muted)", letterSpacing: "0.08em" }}
+          >
             HI, I&apos;M
           </motion.span>
-          <motion.span variants={item} className="block">
+          <motion.span variants={item} className="block text-6xl sm:text-7xl md:text-8xl lg:text-9xl">
             TANVIR
           </motion.span>
-          <motion.span variants={item} className="block">
+          <motion.span variants={item} className="block text-6xl sm:text-7xl md:text-8xl lg:text-9xl">
             FARHAD<span style={{ color: "var(--accent)" }}>.</span>
           </motion.span>
         </motion.h1>
