@@ -20,7 +20,7 @@ export default function Hero() {
       <span className="watermark" style={{ top: "4rem" }}>01</span>
       <div className="mx-auto max-w-6xl px-5 md:px-8 w-full relative z-10">
         <motion.p variants={item} initial="hidden" animate="show" className="kicker mb-6">
-          // SECTION_01 — IDENTITY
+          // SECTION_01 / IDENTITY
         </motion.p>
 
         <motion.h1

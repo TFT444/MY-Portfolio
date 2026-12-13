@@ -25,10 +25,13 @@ export const capabilities = [
     title: "CLOUD SECURITY POSTURE (CSPM)",
     points: [
       "Lead maintainer of OpenShield's scanner engine and AI layer, since week one.",
-      "155 Azure rules: storage, network, identity, AKS, Key Vault.",
-      "Mapped to CIS, NIST CSF, ISO 27001, SOC 2.",
+      "155 Azure rules across storage, network, identity, AKS, Key Vault, post-quantum crypto.",
+      "Vulnerability and misconfiguration detection with risk prioritisation and remediation guidance.",
+      "Attack-path analysis over the cloud resource graph.",
+      "Compliance mapping: CIS, NIST CSF, ISO 27001, SOC 2.",
+      "DevSecOps CI/CD: SAST, secrets, SCA, SBOM, and container scanning.",
     ],
-    chips: ["Azure", "Python", "CSPM", "CIS", "NIST", "ISO 27001"],
+    chips: ["Azure", "Python", "CSPM", "Vulnerability Mgmt", "Attack Paths", "Remediation", "DevSecOps", "CIS", "NIST", "ISO 27001", "SOC 2"],
   },
   {
     title: "DETECTION ENGINEERING & SIEM",
