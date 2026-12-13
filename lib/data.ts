@@ -3,13 +3,13 @@ export const profile = {
   handle: "TANVIR_FARHAD",
   title: "Cloud & AI Security Engineer",
   tagline:
-    "I build open-source security tooling: cloud posture management, detection engineering, and runtime guardrails for autonomous AI agents.",
+    "Cloud and AI security engineer working across the defensive stack: vulnerability management, detection engineering, threat intelligence, incident response, and runtime guardrails for autonomous AI agents.",
   location: "London, UK",
   email: "tanvirfarhad007@gmail.com",
   github: "https://github.com/TFT444",
   linkedin: "https://linkedin.com/in/tanvir-farhad-466940307",
   cv: "/Tanvir-Farhad-CV.pdf",
-  bio: "Final-year BSc Computing Systems student at Ulster University London and a maintainer of OWASP OpenShield, an open-source Azure cloud security posture platform, where I am the lead maintainer of the scanner engine and AI layer. I ship security tooling across cloud posture management, detection engineering, and AI agent safety, and I founded RetailShield and DUSK.",
+  bio: "Final-year BSc Computing Systems student at Ulster University London and lead maintainer of the scanner engine and AI layer at OWASP OpenShield, an open-source Azure cloud security posture platform. My focus is defensive security end to end: cloud posture and vulnerability management, detection engineering and threat-informed detection (MITRE ATT&CK and ATLAS), security triage and incident response, code review, and vulnerability research. I build and ship security tooling across CSPM, SIEM detection, and AI agent safety, and I founded RetailShield and DUSK.",
 };
 
 // Honest, verifiable hero metrics (value animates from 0)
@@ -241,9 +241,14 @@ export const experience = [
     initials: "OS",
     points: [
       "Lead maintainer of the scanner engine and AI layer, since the project's first week.",
-      "155 Azure CSPM rules mapped to CIS, NIST CSF, ISO 27001, SOC 2.",
-      "DevSecOps CI/CD: Bandit, Semgrep, CodeQL, Gitleaks, pip-audit, Syft SBOM, Trivy.",
+      "Built 155 Azure CSPM rules mapped to CIS, NIST CSF, ISO 27001, SOC 2.",
       "RAG AI agent over MCP with prompt-injection and output guardrails (LLM01 / LLM05).",
+      "DevSecOps CI/CD: Bandit, Semgrep, CodeQL, Gitleaks, pip-audit, Syft SBOM, Trivy.",
+      "Vulnerability management: triaged and patched 40+ dependency CVEs (Dependabot).",
+      "Security triage and response: investigate reported issues and drive fixes to resolution.",
+      "Code review: review contributor PRs, request changes, merge approved work to dev and main.",
+      "Bug fixes: resolved engine defects, CI blockers, and failing test suites.",
+      "Roadmap and planning: shaped the CSPM AI direction and auto-remediation next steps.",
     ],
   },
   {
