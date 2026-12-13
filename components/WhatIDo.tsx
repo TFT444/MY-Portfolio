@@ -9,7 +9,7 @@ export default function WhatIDo() {
         <SectionHeading
           index="02"
           title="What I Do"
-          subtitle="Cloud security engineer building posture tooling, detection content, and guardrails for AI agents."
+          subtitle="Cloud and AI security engineer reducing risk across the defensive stack: cloud security posture and vulnerability management, SIEM detection engineering and threat-informed detection, and runtime guardrails for autonomous AI agents."
         />
 
         <div className="divide-y" style={{ borderColor: "var(--border)" }}>
