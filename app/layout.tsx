@@ -18,12 +18,23 @@ const plexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://tanvirfarhad.vercel.app"),
   title: `${profile.name} | ${profile.title}`,
   description: profile.bio,
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
     title: `${profile.name} | ${profile.title}`,
     description: profile.tagline,
+    url: "https://tanvirfarhad.vercel.app",
+    siteName: `${profile.name} Portfolio`,
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${profile.name} | ${profile.title}`,
+    description: profile.tagline,
   },
 };
 
