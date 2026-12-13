@@ -33,7 +33,10 @@ export default function Hero() {
             HI, I&apos;M
           </motion.span>
           <motion.span variants={item} className="block">
-            TANVIR<span style={{ color: "var(--accent)" }}>.</span>
+            TANVIR
+          </motion.span>
+          <motion.span variants={item} className="block">
+            FARHAD<span style={{ color: "var(--accent)" }}>.</span>
           </motion.span>
         </motion.h1>
 
