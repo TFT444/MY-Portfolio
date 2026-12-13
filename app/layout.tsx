@@ -39,8 +39,9 @@ const jsonLd = {
       ],
       hasCredential: {
         "@type": "EducationalOccupationalCredential",
-        name: "SC-500: Cloud and AI Security",
-        credentialCategory: "certificate",
+        name: "Microsoft Certified: Cloud and AI Security Engineer Associate",
+        credentialCategory: "ProfessionalCertification",
+        url: "https://learn.microsoft.com/api/credentials/share/en-us/TanvirFarhad-1699/A4481905249FFA0F?sharingId=7B415E84417ECE1F",
         recognizedBy: { "@type": "Organization", name: "Microsoft" },
       },
     },

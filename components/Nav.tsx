@@ -14,11 +14,17 @@ export default function Nav() {
       }}
     >
       <div className="mx-auto max-w-6xl px-5 md:px-8 h-14 flex items-center justify-between">
-        <a href="#top" className="marker text-sm tracking-widest shrink-0" style={{ color: "var(--text)" }}>
+        <a href="/" className="marker text-sm tracking-widest shrink-0" style={{ color: "var(--text)" }}>
           {profile.handle}
         </a>
 
-        <div className="flex items-center gap-4">
+        <nav className="flex items-center gap-4 md:gap-5">
+          <a href="/resume" className="hidden sm:inline text-xs uppercase tracking-wider opacity-70 hover:opacity-100 transition-opacity" style={{ color: "var(--text)" }}>
+            Resume
+          </a>
+          <a href="/evidence" className="hidden sm:inline text-xs uppercase tracking-wider opacity-70 hover:opacity-100 transition-opacity" style={{ color: "var(--text)" }}>
+            Evidence
+          </a>
           <div className="hidden sm:flex items-center gap-4">
             <a href={profile.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="opacity-70 hover:opacity-100 transition-opacity">
               <IconBrandGithub size={18} />
@@ -30,10 +36,10 @@ export default function Nav() {
               <IconMail size={18} />
             </a>
           </div>
-          <a href="#contact" className="btn whitespace-nowrap shrink-0" style={{ padding: "0.45rem 0.9rem" }}>
+          <a href="/#contact" className="btn whitespace-nowrap shrink-0" style={{ padding: "0.45rem 0.9rem" }}>
             [ Contact ]
           </a>
-        </div>
+        </nav>
       </div>
     </header>
   );

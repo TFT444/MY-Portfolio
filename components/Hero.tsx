@@ -44,7 +44,26 @@ export default function Hero() {
           variants={item}
           initial="hidden"
           animate="show"
-          className="mt-8 max-w-2xl text-sm md:text-base uppercase tracking-wider leading-relaxed"
+          className="mt-6 text-base md:text-xl"
+          style={{ color: "var(--accent)" }}
+        >
+          {profile.title}
+        </motion.p>
+        <motion.p
+          variants={item}
+          initial="hidden"
+          animate="show"
+          className="mt-1 text-xs md:text-sm uppercase tracking-wider"
+          style={{ color: "var(--accent-2)" }}
+        >
+          OWASP OpenShield Lead Maintainer · Microsoft Certified · DevSecOps
+        </motion.p>
+
+        <motion.p
+          variants={item}
+          initial="hidden"
+          animate="show"
+          className="mt-6 max-w-2xl text-sm md:text-base uppercase tracking-wider leading-relaxed"
           style={{ color: "var(--muted)" }}
         >
           {profile.tagline}
@@ -67,11 +86,21 @@ export default function Hero() {
           </a>
         </motion.div>
 
+        <motion.p
+          variants={item}
+          initial="hidden"
+          animate="show"
+          className="mt-6 text-xs"
+          style={{ color: "var(--dim)" }}
+        >
+          Open to Cloud Security, AI Security, Security Engineering, DevSecOps, and Security Operations roles · {profile.location}
+        </motion.p>
+
         <motion.div
           variants={item}
           initial="hidden"
           animate="show"
-          className="mt-14 grid grid-cols-1 sm:grid-cols-3 border-t"
+          className="mt-12 grid grid-cols-1 sm:grid-cols-3 border-t"
           style={{ borderColor: "var(--border)" }}
         >
           {heroStats.map((s, i) => (
