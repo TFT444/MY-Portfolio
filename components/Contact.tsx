@@ -47,7 +47,7 @@ export default function Contact() {
             <IconMapPin size={14} /> {profile.location}
           </span>
           <span className="text-xs" style={{ color: "var(--dim)" }}>
-            © 2026 {profile.name} · built with Next.js
+            © 2026 {profile.name}
           </span>
         </div>
       </div>

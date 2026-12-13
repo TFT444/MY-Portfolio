@@ -30,12 +30,14 @@ export default function Certifications() {
                           <div className="text-xs mt-1" style={{ color: "var(--dim)" }}>{c.issuer} · {c.year}</div>
                         </div>
                       </div>
-                      <span
-                        className="text-[10px] uppercase tracking-wider px-2 py-1 shrink-0"
-                        style={{ color: "var(--accent-2)", border: "1px solid var(--border-hover)" }}
-                      >
-                        Associate
-                      </span>
+                      {"badge" in c && c.badge && (
+                        <span
+                          className="text-[10px] uppercase tracking-wider px-2 py-1 shrink-0"
+                          style={{ color: "var(--accent-2)", border: "1px solid var(--border-hover)" }}
+                        >
+                          {c.badge as string}
+                        </span>
+                      )}
                     </div>
                     <div className="flex flex-wrap gap-3 mt-4">
                       {"verify" in c && c.verify && (

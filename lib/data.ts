@@ -182,6 +182,7 @@ export const certifications = [
     file: "/certificates/SC-500-Cloud-AI-Security-Certificate.pdf",
     verify: "https://learn.microsoft.com/api/credentials/share/en-us/TanvirFarhad-1699/A4481905249FFA0F?sharingId=7B415E84417ECE1F",
     featured: true,
+    badge: "Associate",
   },
   {
     name: "AI-Driven Cybersecurity Analyst",
@@ -208,6 +209,8 @@ export const certifications = [
     issuer: "TryHackMe",
     year: "2026",
     file: "/certificates/AI-Security-Certificate.pdf",
+    featured: true,
+    badge: "Certificate",
   },
 ];
 
